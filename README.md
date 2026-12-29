@@ -25,7 +25,7 @@
 
 <div align="center">
      <img width="495px" align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=MagnoQueiroz&theme=gotham&hide_border=true" />&nbsp;
-     <img align="center" height="188em"  src="https://github-readme-stats.vercel.app/api/top-langs/?username=MagnoQueiroz&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
+     <img align="center" height="188em"  src="https://github-stats-extended.vercel.app/api/top-langs/?username=MagnoQueiroz&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
 </div>
 
 ## 💻 Tech Stack:
