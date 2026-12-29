@@ -26,6 +26,7 @@
 <div align="center">
      <img width="495px" align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=MagnoQueiroz&theme=gotham&hide_border=true" />&nbsp;
      <img align="center" height="188em"  src="https://github-stats-extended.vercel.app/api/top-langs/?username=MagnoQueiroz&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
+  <img src="https://github-stats-extended.vercel.app/api?username=MagnoQueiroz&rank_icon=github&custom_title=Status&show_icons=true&theme=gotham&count_private=true" />
 </div>
 
 ## 💻 Tech Stack:
@@ -68,22 +69,6 @@
   <img src=https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white alt=gmail style="margin-bottom: 5px;"/>
 
 </div>
-<!--
-## 🖥️ Projects: 
-<div align=center>
- 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=MagnoQueiroz&repo=Equac_second&theme=gotham)](https://github.com/synxther/Equac_second)&nbsp;&nbsp;
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=MagnoQueiroz&repo=Portifolio&theme=gotham)](https://github.com/MagnoQueiroz/Portifolio)&nbsp;&nbsp;
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=MagnoQueiroz&repo=cronometro&theme=gotham)](https://github.com/MagnoQueiroz/cronometro)&nbsp;&nbsp;
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=MagnoQueiroz&repo=solution_beecrowd&theme=gotham)](https://github.com/MagnoQueiroz/solution_beecrowd)&nbsp;&nbsp;
-</div>
-
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=synxther&theme=radical&hide_border=false&include_all_commits=true&count_private=true<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=MagnoQueiroz&theme=gotham&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=MagnoQueiroz&theme=gotham&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
--->
 
 
 <!-- 
